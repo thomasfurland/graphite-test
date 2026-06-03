@@ -29,8 +29,8 @@ Keep it that simple to open. Then let the conversation breathe.
 - IC track or does it pull toward management?
 
 ### 2. Ownership — what does a TL "own"?
-- Does a Tech Lead own a *project/area* (e.g. Night Tycoon) or a *team*?
-- Are you already the Tech Lead for Night Tycoon today? If so:
+- Does a Tech Lead own a *project/area* (e.g. NAITEI) or a *team*?
+- Are you already the Tech Lead for NAITEI today? If so:
   - Is that a role you're looking to hand off / share?
   - Could I start owning a slice of it as a trial run?
 - What does "owning" mean day-to-day — architecture? code review bar? roadmap? unblocking people? being the point of contact?
@@ -57,7 +57,7 @@ Keep it that simple to open. Then let the conversation breathe.
 ## Things to listen for / capture during the convo
 
 - [ ] Is TL a title or a responsibility here?
-- [ ] Who currently leads Night Tycoon technically?
+- [ ] Who currently leads NAITEI technically?
 - [ ] Is there a concrete piece of scope I could own next?
 - [ ] Is there a leveling/promo rubric document?
 - [ ] What are his top 2–3 areas of growth for me?
@@ -78,7 +78,7 @@ Pick whichever fits the flow:
 ## After the meeting — fill in
 
 - **What TL means here:**
-- **Night Tycoon ownership status:**
+- **NAITEI ownership status:**
 - **Growth areas Ben named:**
 - **Agreed next steps:**
 - **Follow-up date:**
